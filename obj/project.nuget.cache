@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "dgSpecHash": "/pJ+w5j/oCk=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\hosam\\OneDrive\\Desktop\\Projects\\4th grade\\PL3\\TextAnalyzer\\TextAnalyzer.fsproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\hosam\\.nuget\\packages\\fsharp.core\\9.0.303\\fsharp.core.9.0.303.nupkg.sha512"
+  ],
+  "logs": []
+}

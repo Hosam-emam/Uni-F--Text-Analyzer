@@ -1,0 +1,23 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+	<PropertyGroup>
+		<OutputType>WinExe</OutputType>
+		<TargetFramework>net9.0-windows</TargetFramework>
+		<UseWindowsForms>true</UseWindowsForms>
+		<AssemblyName>TextAnalyzer</AssemblyName>
+	</PropertyGroup>
+
+	<ItemGroup>
+		<Compile Include="Domain.fs" />
+		<Compile Include="InputHandlers.fs" />
+		<Compile Include="Tokenizer.fs" />
+		<Compile Include="MetricsCalculator.fs" />
+		<Compile Include="FrequencyAnalyzer.fs" />
+		<Compile Include="FileExporter.fs" />
+		<Compile Include="Analyzer.fs" />
+		<Compile Include="UI/MainForm.fs" />
+		<Compile Include="Tests/TestSuite.fs" />
+		<Compile Include="Program.fs" />
+	</ItemGroup>
+
+</Project>

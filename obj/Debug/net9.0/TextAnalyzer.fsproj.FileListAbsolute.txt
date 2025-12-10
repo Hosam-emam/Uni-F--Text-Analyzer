@@ -1,0 +1,4 @@
+C:\Users\hosam\OneDrive\Desktop\Projects\4th grade\PL3\TextAnalyzer\obj\Debug\net9.0\TextAnalyzer.fsproj.AssemblyReference.cache
+C:\Users\hosam\OneDrive\Desktop\Projects\4th grade\PL3\TextAnalyzer\obj\Debug\net9.0\TextAnalyzer.AssemblyInfoInputs.cache
+C:\Users\hosam\OneDrive\Desktop\Projects\4th grade\PL3\TextAnalyzer\obj\Debug\net9.0\TextAnalyzer.AssemblyInfo.fs
+C:\Users\hosam\OneDrive\Desktop\Projects\4th grade\PL3\TextAnalyzer\obj\Debug\net9.0\TextAnalyzer.fsproj.CoreCompileInputs.cache
